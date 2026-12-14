@@ -1,0 +1,7 @@
+# Copy to config.toml and edit.
+timezone = "America/New_York"   # your home timezone (IANA name)
+# data_dir = "~/garmin-lab-data"  # where raw files and the warehouse live (default: ./data)
+# tokens = "~/.garminconnect"     # where Garmin login tokens are stored
+request_pause = 1.0               # seconds between Garmin requests
+refresh_days = 3                  # recent days are always re-fetched
+nightsignal_window = 90           # nights in the illness-alert baseline (0 = all history, as published)

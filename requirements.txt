@@ -1,0 +1,7 @@
+garminconnect>=0.3.22
+curl_cffi
+duckdb>=1.1
+pyarrow>=15
+numpy
+garmin-fit-sdk
+pytest

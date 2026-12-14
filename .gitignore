@@ -1,0 +1,19 @@
+# Your data never belongs in the repository.
+data/
+demo/
+app/data/
+config.toml
+*.duckdb
+*.parquet
+*.fit
+*.zip
+
+# Local environments and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+.claude/
